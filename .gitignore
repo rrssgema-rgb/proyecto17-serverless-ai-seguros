@@ -1,0 +1,26 @@
+
+# Credenciales y configuración local
+.env
+.env.*
+!.env.example
+.aws/
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Archivos temporales
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Material de consulta del profesor: no entregar
+Consulta profesor.docx
+Consulta profesor.pdf
